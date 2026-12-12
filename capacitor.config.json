@@ -1,0 +1,8 @@
+{
+  "appId": "com.wisamgames.threecardmonte",
+  "appName": "WISAM 3 CARD MONTE",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
